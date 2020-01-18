@@ -8,5 +8,16 @@
 ## 5.　[M5StickCをいい感じに固定する方法](https://github.com/ymmtynk/bDriverM5/wiki/5.-M5StickC%E3%82%92%E3%81%84%E3%81%84%E6%84%9F%E3%81%98%E3%81%AB%E5%9B%BA%E5%AE%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)  
 ## 6.　[主な部品](https://github.com/ymmtynk/bDriverM5/wiki/6.%E3%80%80%E4%B8%BB%E3%81%AA%E9%83%A8%E5%93%81)  
   
+
+## 7. 購入方法  
+ｂDriverM5については個人売買で対応します。  
+Twitter:[@bCoreBLE](https://twitter.com/bCoreBLE)へDMにて連絡してください。  
+　①bDriverM5 ファーム書込済M5StickC付き　黒色　　　　3,900円  
+　②bDriverM5 ファーム書込済M5StickC付き　白色　　　　3,900円  
+　③bDriverM5 M5StickCなし　黒色　　　　　　　　　 2,600円  
+　④bDriverM5 M5StickCなし　白色　　　　　　　　　 2,600円  
+送料別（基本的にクロネコ宅急便コンパクトで発送します。）  
+支払いは、銀行振込、PayPay、AliPay,WeChatPay、PayPalなど可能な範囲で対応します。  
+  
 回路図、メカデータなどは[Code](https://github.com/ymmtynk/bDriverM5)に置いてあります。  
 
