@@ -10,14 +10,14 @@
   
 
 ## 7. 購入方法  
-ｂDriverM5については個人売買で対応します。  
+~~~ｂDriverM5については個人売買で対応します。  
 Twitter:[@bCoreBLE](https://twitter.com/bCoreBLE)へDMにて連絡してください。  
 　①bDriverM5 ファーム書込済M5StickC付き　黒色　　　　3,900円  
 　②bDriverM5 ファーム書込済M5StickC付き　白色　　　　3,900円  
 　③bDriverM5 M5StickCなし　黒色　　　　　　　　　 2,600円  
 　④bDriverM5 M5StickCなし　白色　　　　　　　　　 2,600円  
 送料別（基本的にクロネコ宅急便コンパクトで発送します。）  
-支払いは、銀行振込、PayPay、AliPay,WeChatPay、PayPalなど可能な範囲で対応します。  
+支払いは、銀行振込、PayPay、AliPay,WeChatPay、PayPalなど可能な範囲で対応します。~~~  
   
 回路図、メカデータなどは[Code](https://github.com/ymmtynk/bDriverM5)に置いてあります。  
 
