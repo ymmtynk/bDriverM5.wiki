@@ -18,6 +18,7 @@ Twitter:[@bCoreBLE](https://twitter.com/bCoreBLE)へDMにて連絡してくだ�
 　④bDriverM5 M5StickCなし　白色　　　　　　　　　 2,600円  
 送料別（基本的にクロネコ宅急便コンパクトで発送します。）  
 支払いは、銀行振込、PayPay、AliPay,WeChatPay、PayPalなど可能な範囲で対応します。~~  
+販売についてはTBDで。  
   
 回路図、メカデータなどは[Code](https://github.com/ymmtynk/bDriverM5)に置いてあります。  
 
